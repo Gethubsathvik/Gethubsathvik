@@ -251,7 +251,7 @@ A full-stack platform that automates financial market analysis and trading-strat
 <br/>
 
 <!-- RECENT_REPOS:START -->
-- [CardioScreen_AI](https://github.com/Gethubsathvik/CardioScreen_AI) — No description yet · `Python`
+- [CardioScreen_AI](https://github.com/Gethubsathvik/CardioScreen_AI) — CardioScreen AI: Compares six ML models on the Cleveland heart-disease data, automatically selects the best... · `Python` · ⭐ 1
 - [QueryX](https://github.com/Gethubsathvik/QueryX) — QueryX is a A natural-language-to-SQL BI tool and Type a question (or write your own SQL), get the SQL, a r... · `Python` · ⭐ 1
 - [Ragnarok-AI](https://github.com/Gethubsathvik/Ragnarok-AI) — No description yet · `Python` · ⭐ 1
 - [Trading_bot](https://github.com/Gethubsathvik/Trading_bot) — Trading Bot – AI-Powered Algorithmic Trading & Market Analysis Platform  Trading Bot is a full-stack algori... · `CSS` · ⭐ 2
@@ -266,7 +266,7 @@ A full-stack platform that automates financial market analysis and trading-strat
 <br/>
 
 <!-- LAST_UPDATED:START -->
-Last refreshed on **2026-12-02 21:51 UTC** by GitHub Actions.
+Last refreshed on **2026-12-04 01:19 UTC** by GitHub Actions.
 <!-- LAST_UPDATED:END -->
 
 </details>
