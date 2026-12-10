@@ -251,12 +251,12 @@ A full-stack platform that automates financial market analysis and trading-strat
 <br/>
 
 <!-- RECENT_REPOS:START -->
+- [QSEC](https://github.com/Gethubsathvik/QSEC) — Email-style web app where every message and attachment is encrypted with a unique key generated via BB84 Qu... · `Python` · ⭐ 1
 - [Quantum-Secure-Email](https://github.com/Gethubsathvik/Quantum-Secure-Email) — A real end-to-end encrypted e-mail client that stays secure against attackers with quantum computers. It se... · `Python` · ⭐ 1
 - [QueryX](https://github.com/Gethubsathvik/QueryX) — QueryX is a A natural-language-to-SQL BI tool and Type a question (or write your own SQL), get the SQL, a r... · `Python` · ⭐ 1
 - [Ragnarok-AI](https://github.com/Gethubsathvik/Ragnarok-AI) — No description yet · `Python` · ⭐ 1
 - [CardioScreen_AI](https://github.com/Gethubsathvik/CardioScreen_AI) — CardioScreen AI: Compares six ML models on the Cleveland heart-disease data, automatically selects the best... · `Python` · ⭐ 1
 - [Trading_bot](https://github.com/Gethubsathvik/Trading_bot) — Trading Bot – AI-Powered Algorithmic Trading & Market Analysis Platform  Trading Bot is a full-stack algori... · `CSS` · ⭐ 2
-- [MCP-Security-Scanner](https://github.com/Gethubsathvik/MCP-Security-Scanner) — MCP Security Scanner is a security tool designed to help identify potential vulnerabilities and misconfigur... · `TypeScript` · ⭐ 1
 <!-- RECENT_REPOS:END -->
 
 </details>
@@ -266,7 +266,7 @@ A full-stack platform that automates financial market analysis and trading-strat
 <br/>
 
 <!-- LAST_UPDATED:START -->
-Last refreshed on **2026-12-09 11:49 UTC** by GitHub Actions.
+Last refreshed on **2026-12-10 14:42 UTC** by GitHub Actions.
 <!-- LAST_UPDATED:END -->
 
 </details>
