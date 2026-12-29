@@ -251,7 +251,7 @@ A full-stack platform that automates financial market analysis and trading-strat
 <br/>
 
 <!-- RECENT_REPOS:START -->
-- [URLCheckX](https://github.com/Gethubsathvik/URLCheckX) — No description yet · `Kotlin`
+- [LinkNazar](https://github.com/Gethubsathvik/LinkNazar) — No description yet · `Kotlin` · ⭐ 1
 - [QueryX](https://github.com/Gethubsathvik/QueryX) — QueryX is a A natural-language-to-SQL BI tool and Type a question (or write your own SQL), get the SQL, a r... · `Python` · ⭐ 1
 - [QSEC](https://github.com/Gethubsathvik/QSEC) — Email-style web app where every message and attachment is encrypted with a unique key generated via BB84 Qu... · `Python` · ⭐ 1
 - [Quantum-Secure-Email](https://github.com/Gethubsathvik/Quantum-Secure-Email) — A real end-to-end encrypted e-mail client that stays secure against attackers with quantum computers. It se... · `Python` · ⭐ 1
@@ -266,7 +266,7 @@ A full-stack platform that automates financial market analysis and trading-strat
 <br/>
 
 <!-- LAST_UPDATED:START -->
-Last refreshed on **2026-12-28 07:10 UTC** by GitHub Actions.
+Last refreshed on **2026-12-29 07:31 UTC** by GitHub Actions.
 <!-- LAST_UPDATED:END -->
 
 </details>
